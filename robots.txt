@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://poincianatreeservices.com/sitemap.xml
